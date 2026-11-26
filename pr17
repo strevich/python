@@ -1,0 +1,13 @@
+class Student:
+    def _init_(self, last_name, first_name, middle_name, group):
+        self.last_name = last_name
+        self.first_name = first_name
+        self.middle_name = middle_name
+        self.group = group
+    def get_short_name(self):
+        return f"{self.last_name} {self.first_name[0]}. {self.middle_name[0]}."
+    def change_group(self, group):
+        self.group = group
+    def get_info(self):
+        return f"{self.last_name} {self.first_name} {self.middle_name}, {self.group}"
+
